@@ -1,2 +1,2 @@
-def connect(timeout=60):
+def connect(timeout=90):
     return timeout
