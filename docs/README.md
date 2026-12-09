@@ -1,1 +1,1 @@
-The default timeout is 60 seconds.
+The default timeout is 90 seconds.
