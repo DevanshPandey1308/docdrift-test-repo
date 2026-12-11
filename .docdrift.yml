@@ -1,0 +1,4 @@
+version: 1
+severity:
+  inline_min: misleading
+  max_inline_comments: 5
